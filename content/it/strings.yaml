@@ -1,0 +1,32 @@
+# Labels the layout uses on many pages. Translate the values, keep the keys.
+book_title: BEAT LAB
+part_word: PARTE
+parts:
+  1: PARTE 1 · CONOSCI IL TUO FM-1
+  2: PARTE 2 · BEAT
+  3: PARTE 3 · SUONI & FX
+  4: PARTE 4 · MELODIA
+  5: PARTE 5 · CANZONI
+  6: AIUTO!
+learn_title: IN QUESTA PARTE IMPARERAI…
+actions:          # the words on the coloured dots
+  tap: TOCCA
+  press: PREMI
+  hold: TIENI
+  turn: GIRA
+  look: GUARDA
+box:              # default box titles
+  tip: TRUCCO PRO
+  oops: OPS!
+mission: MISSIONE
+level_up: LIVELLO SUCCESSIVO
+recipe_kicker: RICETTA BEAT
+grid_label: SUONO · SCEGLI CON
+soft: piano
+tempo: TEMPO
+kit: KIT
+# {kit} and {bpm} are filled in for each recipe
+howto: >-
+  **Prepara:** [knob:ALGORITHM] → traccia 4 · [knob:PRESETS] → [scr:{kit}] · nella schermata
+  [scr:TRACKS] gira [knob:SELECT] su **{bpm}** · tocca [btn:SEQ] per la griglia · poi per ogni riga:
+  tasto nero, poi tasti bianchi · [btn:PLAY]!

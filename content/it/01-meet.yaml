@@ -1,0 +1,193 @@
+part: 1
+pages:
+
+- layout: opener
+  title: Conosci il tuo<br>FM-1
+  sub: Un piccolo studio musicale che sta nello zaino.
+  learn:
+  - Accenderlo e trovare ogni pulsante
+  - Conoscere le quattro tracce colorate
+  - "Scoprire il grande segreto: TOCCA o TIENI"
+  - Suonare batteria e synth per la prima volta
+
+- title: Ecco l'FM-1
+  lead: Ecco tutti i comandi. Non cercare di ricordarli tutti. Li imparerai uno alla volta.
+  blocks:
+  - panel:
+      view: labels
+      screen: tracks-26
+      callouts:   # [control, label, label x, label y, text anchor]
+      - [MASTER, Volume, 30, 262, end]
+      - [SELECT, Tempo, 30, 310, end]
+      - [PRESETS, Suoni & kit, 30, 380, end]
+      - [ALGORITHM, Scegli traccia, 30, 440, end]
+      - [OCT-, Ottava, 30, 500, end]
+      - [SCREEN, Schermo, 395, 225, middle]
+      - [K4, 4 manopole, 975, 290, start]
+      - [GLO, Pulsanti, 975, 400, start]
+      - [REC, REC + PLAY, 975, 473, start]
+      - [B11, Tasti neri, 975, 585, start]
+      - [W16, Tasti bianchi, 975, 668, start]
+  - cols:
+      left:
+      - h3: Manopole (quelle rotonde)
+      - text: |
+          [knob:MASTER] è il **volume**. [knob:ALGORITHM] sceglie quale **traccia** stai suonando.
+          [knob:PRESETS] sceglie il **suono**. [knob:SELECT] imposta il **tempo** (quanto è veloce).
+
+          Da [knob:KNOB 1] a [knob:KNOB 4] cambiano quello che c'è scritto sulle quattro rotelline in
+          fondo allo schermo. Il loro compito cambia in ogni schermata!
+      right:
+      - h3: Pulsanti
+      - p: >-
+          [btn:PLAY] avvia e ferma. [btn:REC] registra. [btn:HOME] ti riporta sempre alla
+          schermata principale. Gli altri pulsanti aprono strumenti che conoscerai in questo libro.
+      - h3: Tasti
+      - p: I tasti suonano note e batteria. Ma fanno anche TANTI altri lavori. Vedrai.
+
+- title: Conosci i tasti
+  lead: >-
+    Questo libro chiama i tasti per **numero**. I tasti bianchi vanno da 1 a 16, da sinistra a destra.
+    I tasti neri vanno da B1 a B11.
+  blocks:
+  - panel: {view: keys, key_numbers: true, key_text: black-numbers}
+  - cols:
+      left:
+      - tip:
+          title: TROVA I TASTI SENZA GUARDARE
+          body: >-
+            Sulla traccia della batteria (o mentre tieni un pulsante di layer), i tasti **1, 5, 9 e 13 sono
+            leggermente illuminati**. Così i 16 tasti bianchi si dividono in **4 gruppi da 4**: 1–4, 5–8,
+            9–12, 13–16. I musicisti contano a quattro, quindi è comodissimo.
+      right:
+      - oops:
+          title: IGNORA LE SCRITTE STAMPATE
+          body: >-
+            Sotto i tasti neri ci sono scritte come **OP1**, **PIT** e **POLY**. Servono al
+            vecchio software dell'FM-1. Il tuo FM-1 usa **SLOOP**, che usa i tasti in modo diverso.
+            Usa solo i numeri di questo libro.
+  - h3: Scrivere i numeri su degli adesivi?
+  - p: >-
+      Se vuoi, attacca piccole etichette con i numeri sopra i tasti bianchi (da 1 a 16). Tanti veri
+      produttori etichettano la loro attrezzatura.
+
+- title: Accendilo
+  blocks:
+  - cols:
+      ratio: w60
+      left:
+      - steps:
+        - press: Sposta l'**interruttore** sul retro dell'FM-1 (vicino alla presa USB-C).
+        - look: Appare il logo SLOOP con la barca a vela, poi la schermata principale. Si chiama schermata [scr:TRACKS].
+        - turn: Gira [knob:MASTER] più o meno a metà. È il volume.
+        - press: Premi qualche tasto bianco. Stai suonando!
+      - oops:
+          title: NON SUCCEDE NIENTE?
+          body: |
+            La batteria potrebbe essere scarica. Collega il cavo USB-C a un caricatore o a un computer e riprova.
+
+            Niente suono? Alza MASTER. Hai le cuffie collegate? Allora il suono va lì invece che nell'altoparlante.
+      right:
+      - panel: {marks: ["2 SCREEN look @395,226", "3 MASTER turn"], view: top, screen: logo}
+      - tip:
+          title: SI RICORDA TUTTO
+          body: >-
+            Quando smetti di suonare, l'FM-1 salva la tua musica da solo dopo qualche secondo.
+            Spegni, riaccendi: è ancora tutto lì.
+
+- title: Le quattro tracce
+  lead: L'FM-1 è come una band con **4 musicisti**. Ognuno si chiama **traccia** e ha il suo colore.
+  blocks:
+  - tracks:
+    - {name: BLU, kind: un synth, hint: ottimo per il basso}
+    - {name: VERDE, kind: un synth, hint: ottimo per gli accordi}
+    - {name: GIALLO, kind: un synth, hint: ottimo per la melodia}
+    - {name: ARANCIONE, kind: la batteria!, hint: 16 suoni di batteria}
+  - cols:
+      ratio: w45
+      left:
+      - screen:
+          img: tracks-26
+          width: 66mm
+          caption: "La schermata TRACKS: quattro tracce, una per riga. Quella evidenziata è quella che stai suonando."
+      right:
+      - steps:
+        - turn: Gira [knob:ALGORITHM] per scegliere una traccia. Lo schermo cambia colore.
+        - press: Suona i tasti. Senti il suono di **quella** traccia.
+        - turn: Gira [knob:PRESETS] per cambiare il suono della traccia. Ce ne sono più di 150!
+      - panel: {marks: ["1 ALGORITHM turn", "3 PRESETS turn"], view: top, screen: tracks-26}
+  - note: >-
+      Le schermate di questo libro vengono da chi ha creato SLOOP. Il tuo potrebbe mostrare un numero
+      di versione più nuovo o essere un pochino diverso. È la stessa cosa.
+
+- title: "Il grande segreto: TOCCA o TIENI"
+  lead: Ogni pulsante fa **due lavori diversi**. Dipende da come lo premi.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          colour: tap
+          title: TOCCA
+          body: |
+            Premi e lascia subito.
+
+            Apre delle **pagine** di impostazioni sullo schermo. Tocca ancora per la pagina successiva.
+
+            [btn:HOME] ti riporta indietro.
+      right:
+      - bigcard:
+          colour: hold
+          title: TIENI
+          body: |
+            Tieni il dito sopra.
+
+            Tasti e manopole fanno **nuovi lavori** mentre tieni premuto. Questo si chiama **layer**.
+            Lascia e tutto torna normale.
+  - h3: "Prova: il layer del mixer"
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 GLO hold", "2 W4 press", "3 W4 press @240,782"], screen: mix-layer}
+      right:
+      - steps:
+        - hold: "[btn:GLO]. Lo schermo mostra 16 riquadri. Un riquadro per ogni tasto bianco."
+        - press: "Tenendo premuto, premi [w:4]. Il riquadro arancione **MUTE 4** si spegne: la batteria è muta!"
+        - press: "Premi di nuovo [w:4]. Si riaccende arancione: la batteria è tornata."
+        - say: Lascia [btn:GLO]. Di nuovo normale!
+      - tip:
+          title: BLOCCA UN LAYER
+          body: >-
+            Ti servono tutte e due le mani? Tieni un pulsante di layer e **tocca** [btn:HOME]. Il layer
+            resta aperto (lo schermo dice [scr:LOCK]). Tocca di nuovo [btn:HOME] per sbloccarlo.
+
+- title: Prima jam
+  lead: Prima di creare qualcosa, suona e basta. Ogni suono dell'FM-1 aspetta di essere scoperto.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - h3: La traccia della batteria
+      - steps:
+        - turn: "[knob:ALGORITHM] sulla traccia **4** (arancione)."
+        - press: Ogni tasto bianco è un tamburo diverso. [w:1] è la cassa, [w:3] il rullante, [w:5] il charleston (hi-hat).
+        - turn: "[knob:PRESETS] sceglie un altro **kit di batteria**. Prova [scr:808], [scr:TECHNO], [scr:JUNGLE], [scr:DUBSTEP]."
+      - h3: I synth
+      - steps:
+          start: 4
+          items:
+          - turn: "[knob:ALGORITHM] sulla traccia **1**, **2** o **3**."
+          - turn: "[knob:PRESETS]: bassi, pianoforti, pad, lead, campane, rumori strani…"
+          - tap: "[btn:OCT-] / [btn:OCT+] spostano i tasti più in basso o più in alto. Toccali insieme per tornare al centro."
+      right:
+      - panel: {marks: ["1 ALGORITHM turn", "2 W1 press", "3 PRESETS turn", "6 OCT+ tap"], screen: tracks-26}
+      - tip:
+          title: IL TRUCCO DEL TASTO TENUTO
+          body: >-
+            Sulla traccia della batteria, tieni [btn:OCT-] mentre colpisci un tamburo per un colpo **piano**.
+            Tieni [btn:OCT+] per un colpo **FORTE**.
+  - mission:
+      title: Esploratore di suoni
+      items:
+      - "Trova 3 kit di batteria che ti piacciono. Scrivili qui: ______________________"
+      - Trova un suono di basso che fa tremare l'altoparlante.
+      - "Trova il suono più strano dell'FM-1. (Suggerimento: cerca SCRATCH, ROBOT o RISER.)"

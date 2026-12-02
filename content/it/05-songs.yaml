@@ -1,0 +1,202 @@
+part: 5
+pages:
+
+- layout: opener
+  title: Canzoni
+  sub: Un loop è fico. Una CANZONE porta le persone in viaggio.
+  learn:
+  - "Capire le sezioni: intro, build, drop, outro"
+  - Salvare i loop negli slot A, B, C e D
+  - Cambiare e correggere un loop salvato
+  - Suonare la canzone dal vivo o registrarne l'ordine
+  - Ricominciare da zero
+
+- title: Come funzionano le canzoni
+  lead: >-
+    Una canzone è fatta di qualche loop suonato in ordine. L'FM-1 ha 4 slot per i loop, chiamati **sezioni**:
+    **A**, **B**, **C** e **D**.
+  blocks:
+  - sections:
+    - {letter: A, name: INTRO, hint: solo batteria & accordi}
+    - {letter: B, name: BUILD, hint: "aggiungi basso, alza il filtro"}
+    - {letter: C, name: DROP, hint: tutto!}
+    - {letter: D, name: BREAK, hint: "niente batteria, relax"}
+  - h3: "Poi una canzone potrebbe andare così:"
+  - songline: [[A, 4 battute], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - h3: "Il trucco: costruisci prima il DROP"
+  - p: >-
+      Fai prima il tuo loop più grande e più bello: beat, basso, accordi, melodia. Poi crea le altre sezioni
+      **togliendo cose**. Molto più facile che partire da zero ogni volta.
+  - cols:
+      left:
+      - tip:
+          title: IL TUO LOOP DI LAVORO
+          body: >-
+            Quello che stai suonando e modificando adesso è il tuo **loop di lavoro**. Le sezioni A–D sono
+            come gli slot di salvataggio di un videogioco. Copi il loop in uno slot, e puoi ricaricare uno slot
+            nel tuo loop.
+      right:
+      - oops:
+          title: UNA CANZONE ALLA VOLTA
+          body: >-
+            L'FM-1 tiene una sola canzone (quattro sezioni). Vuoi tenere una canzone finita e iniziarne una
+            nuova? Chiedi a un adulto di salvare un backup sul computer (vedi le pagine in fondo al libro).
+
+- title: Salva i tuoi loop
+  lead: Tieni [btn:SAVE] e le prime due file di tasti diventano i pulsanti delle sezioni.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: save-layer, width: 60mm, caption: "Tenendo SAVE: la fila 1 suona A–D, la fila 2 salva A–D."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:SAVE] + [w:5] [w:6] [w:7] [w:8]", "**Salva** il loop in A, B, C, D"]
+          - ["[btn:SAVE] + [w:1] [w:2] [w:3] [w:4]", "**Suona** la sezione A, B, C, D"]
+          - ["[btn:SAVE] + [w:13]", "Passa da modalità **loop** ↔ **song**"]
+          - ["[btn:SAVE] + [w:14]", "**Registra** l'ordine della canzone"]
+          - ["[btn:SAVE] + [w:16]", "La schermata **SONG**"]
+  - h3: Crea le sezioni dal tuo drop
+  - steps:
+    - hold: "[btn:SAVE] + [w:7]: il loop completo è salvato come **C** (il drop). Lo schermo dice [scr:SAVED C]."
+    - hold: >-
+        Crea l'**intro**: ferma, scegli la traccia 4 e cancella la cassa ([btn:EDIT] + [w:1]) e svuota
+        il basso (traccia 1, tieni [btn:REC]). Poi [btn:SAVE] + [w:5] per salvarla come **A**.
+    - hold: >-
+        [btn:SAVE] + [w:3] (da fermo) ricarica il drop. Trasformalo in un **build**.
+        Salvalo con [btn:SAVE] + [w:6] come **B**.
+    - hold: "Ricarica C, svuota la batteria (traccia 4, tieni [btn:REC]). Salva con [btn:SAVE] + [w:8] come **D**."
+  - oops:
+      title: SALVARE SOPRA UNA SEZIONE
+      body: >-
+        Se uno slot contiene già qualcosa, l'FM-1 ti chiede se sei sicuro: premi lo stesso tasto
+        **di nuovo entro 3 secondi** per salvarci sopra.
+
+- title: Cambia un loop salvato
+  lead: Hai già salvato la sezione B ma vuoi correggerla? Caricala, cambiala, risalvala.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          screen: save-layer
+          marks: ["1 PLAY tap", "2 SAVE hold @596,522", "2 W2 press", "4 SAVE hold @640,522", "4 W6 press"]
+          lit: {W2: green, W6: green}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] per **fermare**."
+        - hold: "[btn:SAVE] + [w:2]. La sezione B ora è il tuo loop di lavoro."
+        - press: "Cambia quello che vuoi: batteria, basso, suoni, effetti, tempo."
+        - hold: "[btn:SAVE] + [w:6], poi premi di nuovo [w:6] entro 3 secondi. B è aggiornata!"
+  - h3: Cambiare loop dal vivo
+  - p: >-
+      Mentre la musica suona, [btn:SAVE] + [w:1]–[w:4] salta a un'altra sezione. Aspetta la
+      fine della battuta, quindi è sempre a tempo. È così che **esegui dal vivo** una canzone.
+  - tip:
+      title: CATENA VELOCE
+      body: >-
+        Tieni premuto [btn:SAVE] e tocca più tasti di sezione, tipo [w:1] [w:1] [w:2] [w:3]. Lascia.
+        L'FM-1 li suona in quell'ordine, a ripetizione: A A B C A A B C…
+  - oops:
+      title: NON RIESCI A CAMBIARLO?
+      body: >-
+        Se lo schermo dice [scr:STOP THE SONG FIRST], premi [btn:PLAY] per fermare. Alcune modifiche
+        funzionano solo quando la musica è ferma.
+
+- title: Metti in ordine la canzone
+  lead: Due modi per decidere l'ordine della canzone. Usa quello che preferisci.
+  blocks:
+  - cols:
+      left:
+      - bigcard:
+          title: "MODO 1: SUONALA"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] la tua musica."
+              - hold: "[btn:SAVE] + [w:14]. Dalla battuta successiva, l'FM-1 si segna tutto quello che suoni."
+              - hold: "Cambia sezione con [btn:SAVE] + [w:1]–[w:4], quando vuoi."
+              - tap: "[btn:PLAY] per fermare. La canzone è salvata."
+      right:
+      - bigcard:
+          title: "MODO 2: SCRIVILA"
+          colour: yellow
+          blocks:
+          - steps:
+              small: true
+              items:
+              - tap: "[btn:PLAY] per fermare. Vai su [scr:TRACKS] ([btn:HOME]), poi tocca [btn:SAVE]. Si apre la schermata SONG."
+              - turn: "[knob:KNOB 4] imposta quante parti ha la canzone (fino a 16)."
+              - turn: >-
+                  [knob:KNOB 1] sceglie una parte. [knob:KNOB 2] sceglie la sua sezione (A–D).
+                  [knob:KNOB 3] sceglie quante battute.
+              - tap: "[btn:SAVE] per salvare la canzone."
+  - h3: Suona la tua canzone
+  - panel:
+      width: 78%
+      tags: true
+      marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
+      lit: {W13: yellow}
+  - p: >-
+      Tieni [btn:SAVE], premi [w:13]: lo schermo passa alla modalità **song**. Premi [btn:PLAY]: tutta la
+      canzone suona dall'inizio alla fine! Rifai [btn:SAVE] + [w:13] per tornare alla modalità **loop**.
+
+- title: Ricomincia da zero
+  lead: Vuoi un loop nuovo e vuoto? Ecco come. Le sezioni salvate A–D **restano al sicuro**.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {marks: ["1 PLAY tap", "2 GLO tap", "3 SAVE tap", "4 SELECT turn", "5 K4 turn"]}
+      right:
+      - steps:
+        - tap: "[btn:PLAY] per fermare la musica."
+        - tap: "[btn:GLO] (va bene qualsiasi pagina; dobbiamo solo uscire dalla schermata TRACKS)."
+        - tap: "[btn:SAVE]. Si aprono le pagine SAVE."
+        - turn: "[knob:SELECT] finché in alto sullo schermo c'è scritto [scr:TOOLS]."
+        - turn: >-
+            [knob:KNOB 4] (NEW) di uno scatto. Lo schermo dice [scr:AGAIN: NEW]. Giralo subito di **un altro
+            scatto**.
+      - p: Fatto! Quattro tracce vuote con i suoni iniziali, a 90 BPM.
+  - cards:
+    - title: Solo una traccia?
+      body: Tieni [btn:REC] per 2 secondi. Viene svuotata solo la traccia che hai scelto.
+    - title: Solo un tamburo?
+      body: "Da fermo: tieni [btn:EDIT] e premi il tasto del tamburo. Sparisce da tutto il beat."
+    - title: Ops, quello sbagliato!
+      body: "[btn:EDIT] + [btn:OCT-] annulla. Fallo subito."
+  - oops:
+      title: ATTENZIONE
+      body: >-
+        Prima di ricominciare da zero, salva in una sezione tutto quello che ti piace. NEW tiene solo quello che c'è in
+        A, B, C e D.
+
+- kicker: MISSIONE FINALE
+  title: Crea un brano intero
+  lead: >-
+    Sai tutto quello che ti serve. Progetta il tuo brano qui, poi crealo. Compila questa pagina a matita!
+  blocks:
+  - plan:
+    - "Nome del brano:"
+    - ["Stile:", "Tempo:"]
+    - "Kit di batteria:"
+    - "Suono del basso (1):"
+    - "Suono degli accordi (2):"
+    - "Suono della melodia (3):"
+  - h3: Ordine della canzone (scrivi una sezione e le battute in ogni casella)
+  - slots: {count: 8, label: battute}
+  - mission:
+      title: La grande sfida
+      items:
+      - Costruisci il loop del DROP e salvalo come C.
+      - Crea A, B e D togliendo cose.
+      - Metti in ordine la canzone e salvala.
+      - Suonala in modalità song dall'inizio alla fine.
+      - Falla sentire alla tua famiglia. Fai un inchino.
+  - cert:
+      title: ★ PRODUTTORE CERTIFICATO ★
+      line: "Firma: ______________________ &nbsp;&nbsp; Data: ____________"

@@ -1,0 +1,125 @@
+part: 3
+pages:
+
+- layout: opener
+  title: Suoni<br>& FX
+  sub: Distorci, schiaccia, fai eco, al contrario. Fallo suonare come nessun altro.
+  learn:
+  - Usare 27 effetti istantanei mentre il beat suona
+  - Muovere il filtro come un DJ
+  - Aggiungere eco e riverbero
+  - Mutare, mettere in solo e fare un drop
+
+- title: Effetti al volo
+  lead: >-
+    Tieni [btn:FX] e ogni tasto diventa un **effetto**. Dura solo finché tieni il tasto.
+    Lascia e torna tutto normale. Non viene registrato niente, quindi non puoi rompere nulla!
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: punch-26, width: 60mm, caption: "Tenendo FX: i tasti bianchi sono i riquadri larghi, i tasti neri stanno sopra."}
+      right:
+      - panel: {marks: ["1 PLAY tap", "2 FX hold", "3 W7 press"]}
+      - steps:
+          small: true
+          items:
+          - tap: "[btn:PLAY] il tuo beat."
+          - hold: "[btn:FX]."
+          - press: "Tieni [w:7]: **tape stop**! Tutto il brano rallenta e si spegne."
+  - fxkeys: true
+  - tip:
+      title: ANCHE I TASTI NERI
+      body: >-
+        Con [btn:FX] tenuto, i tasti neri hanno altri 11 effetti. I migliori: [b:1] **kill low** (il basso
+        sparisce, poi rientra di colpo!), [b:4] **rewind**, [b:8] **freeze**, [b:11] **fade out**.
+
+- title: Manopole da DJ
+  lead: Mentre tieni [btn:FX], le quattro manopole diventano comandi da DJ per tutto il brano.
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel:
+          view: top
+          screen: punch-26
+          marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
+      right:
+      - steps:
+        - hold: "[btn:FX] (oppure bloccalo: tieni [btn:FX] e tocca [btn:HOME])."
+        - turn: >-
+            [knob:KNOB 1] **FILTER**. Sinistra = ovattato, come sott'acqua. Destra = sottile e metallico.
+            Al centro = spento. Muovilo piano per creare attesa (build-up)!
+        - turn: "[knob:KNOB 2] **DUST**. Lo fa suonare come un vecchio disco impolverato."
+        - turn: "[knob:KNOB 3] **DUCK**. Le tracce synth pompano con la cassa. Molto techno."
+        - turn: "[knob:KNOB 4] **TRACK FILTER**. Come KNOB 1, ma solo per la traccia che hai scelto."
+  - cols:
+      left:
+      - tip:
+          title: LANCI
+          body: >-
+            Tieni [btn:FX] + [btn:OCT-]: tutto affoga nel **riverbero** finché tieni premuto.
+            [btn:FX] + [btn:OCT+]: un'**eco** gigante. Fallo sull'ultimo tempo prima del drop.
+      right:
+      - mission:
+          title: DJ
+          items:
+          - Muovi il filtro da sinistra al centro in 4 battute.
+          - Fai un tape stop alla fine di una battuta.
+          - Togli i bassi, poi riportali sull'1.
+
+- title: Eco e riverbero
+  lead: "Il riverbero fa sembrare un suono dentro una stanza enorme. L'eco (delay) lo ripete: ehi… ehi… ehi…"
+  blocks:
+  - cols:
+      ratio: w55
+      left:
+      - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
+      right:
+      - steps:
+        - turn: "[knob:ALGORITHM]: scegli una traccia synth (1, 2 o 3)."
+        - tap: "[btn:FX]. Si apre la pagina FX."
+        - turn: "[knob:KNOB 3] **DLY**: più eco."
+        - turn: "[knob:KNOB 4] **REV**: più riverbero."
+      - p: "[knob:KNOB 1] DST aggiunge **distorsione** (croccante!). [knob:KNOB 2] CHO aggiunge chorus (largo e luccicante)."
+  - tip:
+      title: ALTRE PAGINE FX
+      body: >-
+        Tocca [btn:FX] più volte per sfogliare altre pagine: **FILTER**, **SLICER** (taglia il
+        suono a ritmo), **INSERT** (fuzz, crush, phaser…) e le impostazioni di eco e riverbero.
+        Gira [knob:SELECT] per tornare indietro di una pagina.
+  - oops:
+      title: LA BATTERIA È DIVERSA
+      body: >-
+        Il riverbero della batteria sta nella griglia: tocca [btn:SEQ] sulla traccia 4 fino alla pagina
+        **kit**. [knob:KNOB 3] è il riverbero della batteria.
+
+- title: Il mixer & il DROP
+  lead: >-
+    Tieni [btn:GLO] per avere il **mixer**. Mutare e riaccendere le tracce è il modo in cui DJ e produttori
+    rendono le cose emozionanti.
+  blocks:
+  - cols:
+      ratio: w45
+      left:
+      - screen: {img: mix-layer, width: 60mm, caption: "Il layer MIX: la prima riga muta, la seconda mette in solo."}
+      right:
+      - table:
+          style: mini big
+          rows:
+          - ["[btn:GLO] + [w:1]–[w:4]", "**Muta** traccia 1–4"]
+          - ["[btn:GLO] + [w:5]–[w:8]", "**Solo** traccia 1–4 (suona solo quella)"]
+          - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Volume** traccia 1–4"]
+          - ["[btn:GLO] + [w:9]", "**Fill** di batteria"]
+          - ["[btn:GLO] + [w:16]", "**Tap** tempo"]
+  - h3: Come fare un DROP
+  - steps:
+    - hold: "[btn:GLO] e muta la batteria ([w:4]) e il basso ([w:1]). Continuano a suonare solo accordi o melodia."
+    - hold: "[btn:FX] e gira lentamente [knob:KNOB 1] a destra per qualche battuta. Tensione…"
+    - hold: "Sull'ultimo tempo: [btn:FX] + [btn:OCT-] per un lancio di riverbero."
+    - press: "Esattamente sull'**1**: riporta il filtro al centro e riaccendi batteria e basso. **DROP!**"
+  - mission:
+      title: Drop
+      items:
+      - Fai un drop con il tuo beat techno o dubstep.
+      - Fallo sentire a qualcuno. Guarda la sua faccia.
